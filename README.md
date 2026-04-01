@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Bogdan 👋</h1>
+<h1 align="center">Hi, I'm Bogdan </h1>
 
 
 
@@ -20,19 +20,28 @@
 
 ## 🚀 Featured Projects
 
+### 📊 Sales Analytics & Forecasting Model
+- Built an end-to-end analytics system using multi-source retail data  
+- Developed a forecasting model to predict future sales trends  
+- Created dashboards and insights to support business decision-making  
+
+🔗 https://github.com/BogdanMygovych/Sales-Analytics-Forecasting-Model  
+
+---
+
 ### ☕ Coffee Shop Sales Analytics
-- Analyzed 149K+ transactions to identify revenue trends  
-- Built dashboards to track KPIs  
-- Delivered actionable insights  
+- Analyzed 150K+ transactions to identify revenue trends and customer behavior  
+- Built dashboards to track KPIs such as revenue, orders, and average order value  
+- Identified peak sales hours and top-performing products  
 
 🔗 https://github.com/BogdanMygovych/Coffee-Shop-Analytics-Dashboard  
 
 ---
 
 ### 🛒 E-Commerce Sales Analysis
-- Performed customer segmentation and revenue analysis  
-- Identified top customers driving revenue  
-- Built dashboards using SQL and Power BI  
+- Performed customer segmentation and revenue analysis using SQL and Excel  
+- Identified top 20% of customers driving majority of revenue  
+- Built dashboards using Power BI to track business performance  
 
 🔗 https://github.com/BogdanMygovych/E-Commerce-Sales-Analysis  
 
