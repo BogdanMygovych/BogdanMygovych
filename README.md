@@ -1,8 +1,19 @@
 <h1 align="center">Hi, I'm Bogdan 👋</h1>
 
+
+
 <p align="center">
   <b>Data Analyst | MBA (Data Analytics) & B.S. Computer Science</b><br>
   Turning data into business insights using SQL, Excel, and dashboards
+  
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-Analytics-blue" />
+  <img src="https://img.shields.io/badge/Excel-Advanced-green" />
+  <img src="https://img.shields.io/badge/Power%20BI-Dashboard-yellow" />
+  <img src="https://img.shields.io/badge/Tableau-Visualization-orange" />
+  <img src="https://img.shields.io/badge/Python-Pandas-red" />
 </p>
 
 ---
@@ -27,14 +38,39 @@
 
 ---
 
-## 🧠 Skills
+## 🧠 Technical Skills
 
-- SQL  
-- Excel  
-- Power BI  
-- Tableau  
-- Python  
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-Advanced-blue" />
+  <img src="https://img.shields.io/badge/Excel-Advanced-green" />
+  <img src="https://img.shields.io/badge/Power%20BI-Dashboard-yellow" />
+  <img src="https://img.shields.io/badge/Tableau-Visualization-orange" />
+  <img src="https://img.shields.io/badge/Python-Pandas-red" />
+</p>
 
+### 📊 Data Analysis
+- Data Cleaning & Transformation  
+- Exploratory Data Analysis (EDA)  
+- KPI Development & Tracking  
+- Business Insights & Reporting  
+
+### 🗄️ SQL
+- GROUP BY, JOINs, Aggregations  
+- Trend and performance analysis  
+
+### 📈 Excel
+- PivotTables, VLOOKUP  
+- KPI reporting  
+
+### 📊 Visualization
+- Power BI & Tableau dashboards  
+- Data storytelling  
+
+### 🐍 Python
+- Pandas, data cleaning, analysis  
+
+### ⚙️ Tools
+- Git, GitHub, MySQL, Jupyter  
 ---
 
 ## 📬 Contact
